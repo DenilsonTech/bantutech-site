@@ -14,7 +14,7 @@ const Header = () => {
         </p>
         <button
           type="button"
-          className="flex items-center gap-2 bg-[#ffab00] hover:bg-[#ffba2f] duration-500 cursor-pointer p-2 mt-4 rounded-2xl text-white"
+          className="flex items-center gap-2 bg-[#020659] hover:bg-[#2b2d52f3] duration-500 cursor-pointer p-2 mt-4 rounded-2xl text-white"
         >
           Quero Saber Mais <FaArrowAltCircleDown />
         </button>

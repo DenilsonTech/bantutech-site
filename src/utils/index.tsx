@@ -1,26 +1,68 @@
 export const courses = [
   {
     id: 1,
-    icon: '/assets/icons/robot.png',
+    icon: "/assets/icons/robot.png",
     title: "Robótica",
     description: "Construa e programe robôs de verdade.",
   },
   {
     id: 2,
-    icon: '/assets/icons/ai.png',
+    icon: "/assets/icons/ai.png",
     title: "Inteligência Artificial",
     description: "Descubra como as máquinas podem pensar.",
   },
   {
     id: 3,
-    icon: '/assets/icons/machine-learning.png',
+    icon: "/assets/icons/machine-learning.png",
     title: "Machine Learning",
     description: "Dê inteligência aos sistemas com dados.",
   },
   {
     id: 4,
-    icon: '/assets/icons/iot.png',
+    icon: "/assets/icons/iot.png",
     title: "Internet das coisas",
     description: "Conecte dispositivos ao mundo digital.",
+  },
+];
+
+export const plans = [
+  {
+    id: 1,
+    price: "500MZN/Ciclo",
+    title: "Programa Curto",
+    content: [
+      { id: 1, contentDescription: "4-6 semanas(08-12 aulas)" },
+      { id: 2, contentDescription: "Aulas Teóricas" },
+      { id: 3, contentDescription: "Aulas práticas" },
+      { id: 4, contentDescription: "Acesso a 2Kits ABP partilhados" },
+    ],
+  },
+  {
+    id: 2,
+    title: "Programa Médio",
+    price: "700MZN/Ciclo",
+    content: [
+      { id: 1, contentDescription: "8-10 semanas(16-20 aulas)" },
+      { id: 2, contentDescription: "Diagnóstico Digital" },
+      { id: 3, contentDescription: "Demo Day" },
+      { id: 4, contentDescription: "Relatório individual" },
+      { id: 3, contentDescription: "Acesso a 3Kits ABP partilhados" },
+      { id: 3, contentDescription: "Acesso a tela interactiva" },
+      { id: 3, contentDescription: "Acesso a Tablets Dondza" },
+    ],
+  },
+  {
+    id: 3,
+    price: "1.200MZN/Mês",
+    title: "Programa Anual",
+    content: [
+      { id: 1, contentDescription: "36-40 semanas(72-80 aulas)" },
+      { id: 2, contentDescription: "Tier 1 Fundamentos/scratch" },
+      { id: 3, contentDescription: "Tier 2 Arduino/IoT intro." },
+      { id: 4, contentDescription: "Tier 2 Python/robótica autónoma" },
+      { id: 3, contentDescription: "Feira de robótica" },
+      { id: 3, contentDescription: "Acesso a 11 kits ABP" },
+      { id: 3, contentDescription: "Actualização regular de Kits ABP" },
+    ],
   },
 ];

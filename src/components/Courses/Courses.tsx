@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const Courses = () => {
   return (
-    <section className="min-h-screen bg-[#020659] py-16 p-5 ">
+    <section className="min-h-screen bg-[#020659ec] py-16 p-5 ">
       <div className="text-center mb-12">
         <h2 className="text-3xl font-bold text-white">Nossos Cursos</h2>
         <p className="text-white mt-2">
@@ -16,7 +16,7 @@ const Courses = () => {
         {courses.map((course, i) => (
           <div
             key={i}
-            className="bg-[#e6f0ff] rounded-xl shadow-md p-6 text-center transition transform hover:scale-105 hover:shadow-xl"
+            className="bg-white rounded-xl shadow-md p-6 text-center transition transform hover:scale-105 hover:shadow-xl"
           >
             <div className="flex justify-center mb-4">
               <Image

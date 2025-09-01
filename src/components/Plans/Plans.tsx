@@ -1,0 +1,42 @@
+import { plans } from "@/utils";
+import { FaCheck } from "react-icons/fa";
+
+const Plans = () => {
+  return (
+    <section className="min-h-screen mx-auto px-6 py-12 max-w-6xl">
+      <h1 className="text-4xl font-bold text-center text-gray-800 mb-12">
+        Confira os nossos pacotes
+      </h1>
+
+      <div className="grid gap-8 md:grid-cols-3">
+        {plans.map((plan) => (
+          <div
+            key={plan.id}
+            className="flex flex-col items-center rounded-2xl border border-gray-200 shadow-sm hover:shadow-lg transition-shadow p-6 bg-white"
+          >
+            <h3 className="text-xl font-semibold text-gray-900 mb-2">
+              {plan.title}
+            </h3>
+            <p className="text-2xl font-bold text-[#020659] mb-6">
+              {plan.price}
+            </p>
+
+            <ul className="w-full space-y-3">
+              {plan.content.map((planContent) => (
+                <li
+                  key={planContent.id}
+                  className="flex items-center gap-3 text-gray-700"
+                >
+                  <FaCheck className="text-[#020659] " />
+                  {planContent.contentDescription}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default Plans;

@@ -1,3 +1,5 @@
+import { FaLocationDot } from "react-icons/fa6";
+
 export const courses = [
   {
     id: 1,
@@ -96,4 +98,23 @@ export const menus = [
   { href: "/courses", label: "Cursos" },
   { href: "/plans", label: "Planos" },
   { href: "/benefits", label: "Benefícios" },
+];
+
+export const contacts = [
+  {
+    id: 1,
+    label: "Tel",
+    value: "+258 86 127 0139",
+  },
+  {
+    id: 2,
+    label: "Email",
+    value: "contacto@dondzalandia.co.mz",
+  },
+  {
+    id: 3,
+    label: "",
+    value: "Av. Mao Tse Tung, 392, Bairro Sommerschield",
+    icon: <FaLocationDot className="mr-2 text-[var(--main-color)]" />,
+  },
 ];

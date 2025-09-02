@@ -1,6 +1,7 @@
 import About from "@/components/About/About";
 import Benefits from "@/components/Benefits/Benefits";
 import Courses from "@/components/Courses/Courses";
+import Footer from "@/components/Footer/Footer";
 import Form from "@/components/Form/Form";
 import Header from "@/components/Header/Header";
 import NavBar from "@/components/NavBar/NavBar";
@@ -16,6 +17,7 @@ const Home = () => {
       <Plans />
       <Benefits />
       <Form />
+      <Footer />
     </>
   );
 };

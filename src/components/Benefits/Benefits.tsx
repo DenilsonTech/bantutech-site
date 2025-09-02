@@ -2,13 +2,7 @@
 
 import { slides } from "@/utils";
 import { useEffect, useState } from "react";
-import {
-  FaArrowAltCircleLeft,
-  FaArrowAltCircleRight,
-  FaArrowLeft,
-  FaArrowRight,
-} from "react-icons/fa";
-import { GoDotFill } from "react-icons/go";
+import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 const Benefits = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -38,7 +32,7 @@ const Benefits = () => {
     <section className="min-h-screen mx-auto m-4 relative flex flex-col">
       <p className="p-2">
         <span className="text-[#020659] font-semibold">#</span>BantuTech
-        <span className="text-[#020659] font-semibold"> Benefícios</span>
+        <span className="text-[#020659] font-semibold">Benefícios</span>
       </p>
       <h1 className="text-4xl p-2 font-light">Por Quê BantuTech?</h1>
       <p className="p-2">
@@ -46,7 +40,7 @@ const Benefits = () => {
         <span className="inline-block w-[10px] h-[10px] rounded-full bg-[#020659]" />
       </p>
 
-      <div className="relative mx-auto rounded-2xl overflow-hidden m-2 p-2 h-[70vh] w-[95%]">
+      <div className="relative mx-auto overflow-hidden m-2 p-2 h-[75vh] w-[100%]">
         {slides.map((slide, index) => (
           <div
             key={index}

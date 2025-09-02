@@ -66,3 +66,26 @@ export const plans = [
     ],
   },
 ];
+
+export const slides = [
+  {
+    id: 1,
+    title: "Telas Interactivas de Aprendizagem",
+    url: "/assets/images/interactive-screens.png",
+  },
+  {
+    id: 2,
+    title: "Plataformas Digitais de Programação",
+    url: "/assets/images/programming-platform.jpg",
+  },
+  {
+    id: 3,
+    title: "Avaliação Digital",
+    url: "/assets/images/digital-evaluation.jpg",
+  },
+  {
+    id: 4,
+    title: "Kits de Aprendizagem Prática",
+    url: "/assets/images/learning-kits.jpg",
+  },
+];

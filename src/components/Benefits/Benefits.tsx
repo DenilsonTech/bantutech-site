@@ -29,18 +29,29 @@ const Benefits = () => {
   const currentSlide = slides[currentIndex];
 
   return (
-    <section className="min-h-screen mx-auto m-4 relative flex flex-col">
-      <p className="p-2">
-        <span className="text-[#020659] font-semibold">#</span>BantuTech
-        <span className="text-[#020659] font-semibold">Benefícios</span>
-      </p>
-      <h1 className="text-4xl p-2 font-light">Por Quê BantuTech?</h1>
-      <p className="p-2">
-        Porque aprender tecnologia deve ser divertido{" "}
-        <span className="inline-block w-[10px] h-[10px] rounded-full bg-[#020659]" />
-      </p>
+    <section className="min-h-screen mx-auto m-4 relative flex flex-col lg:flex-row lg:w-fit">
+      <div className="lg:m-4 lg:mx-auto">
+        <p className="p-2">
+          <span className="text-[#020659] font-semibold">#</span>BantuTech
+          <span className="text-[#020659] font-semibold">Benefícios</span>
+        </p>
+        <h1 className="text-4xl p-2 font-light">Por Quê BantuTech?</h1>
+        <p className="p-2 lg:text-[20px] lg:w-[600px]">
+          Porque aprender tecnologia deve ser divertido! Aqui, os alunos colocam
+          a mão na massa desde o primeiro dia, explorando programação,
+          inteligência artificial, robótica e outras tecnologias emergentes{" "}
+          <span className="inline-block w-[10px] h-[10px] rounded-full bg-[#020659]" />
+        </p>
 
-      <div className="relative mx-auto overflow-hidden m-2 p-2 h-[75vh] w-[100%]">
+        <button
+          type="button"
+          className="hidden lg:block p-3 m-2 bg-[#020659] text-white hover:scale-95 duration-150  rounded-2xl cursor-pointer"
+        >
+          Entre em contacto connosco!!
+        </button>
+      </div>
+
+      <div className="relative mx-auto overflow-hidden m-2 p-2 h-[75vh] md:w-full lg:w-[50%] lg:rounded-2xl">
         {slides.map((slide, index) => (
           <div
             key={index}

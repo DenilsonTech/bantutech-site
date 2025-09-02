@@ -8,7 +8,7 @@ const Plans = () => {
         Confira os nossos pacotes
       </h1>
 
-      <div className="grid gap-8 md:grid-cols-3">
+      <div className="flex flex-col gap-2 md:flex-row md:gap-3.5">
         {plans.map((plan) => (
           <div
             key={plan.id}

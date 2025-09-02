@@ -93,11 +93,11 @@ export const slides = [
 ];
 
 export const menus = [
-  { href: "/home", label: "Home" },
-  { href: "/about-us", label: "Sobre o Projecto" },
-  { href: "/courses", label: "Cursos" },
-  { href: "/plans", label: "Planos" },
-  { href: "/benefits", label: "Benefícios" },
+  { href: "#home", label: "Home" },
+  { href: "#about-us", label: "Sobre o Projecto" },
+  { href: "#courses", label: "Cursos" },
+  { href: "#plans", label: "Planos" },
+  { href: "#benefits", label: "Benefícios" },
 ];
 
 export const contacts = [

@@ -1,6 +1,6 @@
 const Form = () => {
   return (
-    <section className="flex flex-col items-center justify-between bg-gray-100 w-[95%] mx-auto  rounded-2xl p-5  border border-gray-200 shadow-sm lg:flex-row ">
+    <section className="flex flex-col items-center justify-between bg-gray-100 w-[95%] mx-auto  rounded-2xl p-5  border border-gray-200 shadow-sm lg:flex-row " id="contact-us">
       <div className="flex flex-col lg:flex-row lg:justify-between w-full lg:gap-30">
         <div className="p-2">
           <h1 className=" font-semibold text-3xl lg:text-4xl">

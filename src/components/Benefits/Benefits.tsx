@@ -29,7 +29,7 @@ const Benefits = () => {
   const currentSlide = slides[currentIndex];
 
   return (
-    <section className="min-h-screen mx-auto m-4 relative flex flex-col lg:flex-row lg:w-fit">
+    <section className="min-h-screen mx-auto m-4 relative flex flex-col lg:flex-row lg:w-fit" id="benefits">
       <div className="lg:m-4 lg:mx-auto">
         <p className="p-2">
           <span className="text-[#020659] font-semibold">#</span>BantuTech

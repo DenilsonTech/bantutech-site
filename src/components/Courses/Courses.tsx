@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const Courses = () => {
   return (
-    <section className="min-h-screen bg-[#020659ec] py-16 p-5 ">
+    <section className="min-h-screen bg-[#020659ec] py-16 p-5 " id="courses">
       <div className="text-center mb-12">
         <h2 className="text-4xl font-bold text-white">Nossos Cursos</h2>
         <p className="text-white mt-2 md:text-[20px]">

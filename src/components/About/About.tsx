@@ -3,7 +3,7 @@ import childrenWithRobots from "../../../public/assets/images/children-with-robo
 
 const About = () => {
   return (
-    <section className="min-h-screen mx-auto mt-16 flex flex-col items-center sm:flex-row sm:mt-0.5 sm:gap-4 sm:justify-between">
+    <section className="min-h-screen mx-auto mt-16 flex flex-col items-center sm:flex-row sm:mt-0.5 sm:gap-4 sm:justify-between" id="about-us">
       <div>
         <Image
           src={childrenWithRobots}

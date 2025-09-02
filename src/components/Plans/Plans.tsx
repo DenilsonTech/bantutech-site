@@ -3,7 +3,7 @@ import { FaCheck } from "react-icons/fa";
 
 const Plans = () => {
   return (
-    <section className="min-h-screen mx-auto px-6 py-12 max-w-6xl">
+    <section className="min-h-screen mx-auto px-6 py-12 max-w-6xl" id="plans">
       <h1 className="text-4xl font-bold text-center text-gray-800 mb-12">
         Confira os nossos pacotes
       </h1>

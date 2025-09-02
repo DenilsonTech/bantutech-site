@@ -26,7 +26,7 @@ const NavBar = () => {
         <ul className="hidden md:flex gap-7 text-white">
           {menus.map((link) => (
             <li key={link.href}>
-              <Link
+              <a
                 href={link.href}
                 className={`cursor-pointer pb-1 border-b-2  hover:border-[var(--main-color)] transition-all duration-200
                     ${
@@ -36,7 +36,7 @@ const NavBar = () => {
                     }`}
               >
                 {link.label}
-              </Link>
+              </a>
             </li>
           ))}
         </ul>
@@ -86,7 +86,7 @@ const NavBar = () => {
                 width={18}
                 height={18}
               />
-              <span >Contacte-nos</span>
+              <span>Contacte-nos</span>
             </a>
           </div>
         </ul>

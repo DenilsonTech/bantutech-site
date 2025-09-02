@@ -21,13 +21,13 @@ const Footer = () => {
             </p>
             <ul className="flex flex-col gap-2 text-gray-600 text-sm">
               {menus.map((m) => (
-                <Link
+                <a
                   key={m.label}
                   href={m.href}
                   className="hover:text-[var(--main-color)] transition"
                 >
                   {m.label}
-                </Link>
+                </a>
               ))}
             </ul>
           </div>

@@ -89,3 +89,11 @@ export const slides = [
     url: "/assets/images/learning-kits.jpg",
   },
 ];
+
+export const menus = [
+  { href: "/home", label: "Home" },
+  { href: "/about-us", label: "Sobre o Projecto" },
+  { href: "/courses", label: "Cursos" },
+  { href: "/plans", label: "Planos" },
+  { href: "/benefits", label: "Benefícios" },
+];

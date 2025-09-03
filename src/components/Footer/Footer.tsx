@@ -1,10 +1,9 @@
 import { contacts, menus } from "@/utils";
 import Image from "next/image";
-import Link from "next/link";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#F6F6F6] my-8 px-8 md:px-20 py-12 border-t border-gray-200">
+    <footer className="bg-[#F6F6F6] mt-10 px-8 md:px-20 py-12 border-t border-gray-200">
       <div className="flex flex-col md:flex-row md:justify-between gap-12 md:gap-20 max-w-6xl mx-auto">
         <div className="flex flex-col gap-6 md:w-[30%]">
           <Image

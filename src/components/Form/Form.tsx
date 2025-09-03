@@ -2,11 +2,11 @@ const Form = () => {
   return (
     <section className="flex flex-col items-center justify-between bg-gray-100 w-[95%] mx-auto  rounded-2xl p-5  border border-gray-200 shadow-sm lg:flex-row " id="contact-us">
       <div className="flex flex-col lg:flex-row lg:justify-between w-full lg:gap-30">
-        <div className="p-2">
+        <div className="p-2 flex flex-col gap-3">
           <h1 className=" font-semibold text-3xl lg:text-4xl">
             Prepare a sua Escola para o Futuro!!
           </h1>
-          <p className="p-2 lg:text-[20px]">
+          <p className="lg:text-[20px]">
             Transforme o aprendizado dos seus alunos com as ferramentas mais
             inovadoras do mercado <span className="inline-block w-[10px] h-[10px] rounded-full bg-[#020659]" />
           </p>

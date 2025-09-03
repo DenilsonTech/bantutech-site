@@ -29,14 +29,14 @@ const Benefits = () => {
   const currentSlide = slides[currentIndex];
 
   return (
-    <section className="min-h-screen mx-auto m-4 relative flex flex-col lg:flex-row lg:w-fit" id="benefits">
-      <div className="lg:m-4 lg:mx-auto">
+    <section className="min-h-screen my-30 md:my-10 flex flex-col px-6 justify-center gap-5 md:flex-col lg:flex-row" id="benefits">
+      <div className="lg:m-4 lg:mx-auto lg:max-w-[40%]">
         <p className="p-2">
           <span className="text-[#020659] font-semibold">#</span>BantuTech
           <span className="text-[#020659] font-semibold">Benefícios</span>
         </p>
         <h1 className="text-4xl p-2 font-light">Por Quê BantuTech?</h1>
-        <p className="p-2 lg:text-[20px] lg:w-[600px]">
+        <p className="p-2 lg:text-[20px] ">
           Porque aprender tecnologia deve ser divertido! Aqui, os alunos colocam
           a mão na massa desde o primeiro dia, explorando programação,
           inteligência artificial, robótica e outras tecnologias emergentes{" "}
@@ -51,7 +51,7 @@ const Benefits = () => {
         </button>
       </div>
 
-      <div className="relative mx-auto overflow-hidden m-2 p-2 h-[75vh] md:w-full lg:w-[50%] lg:rounded-2xl">
+      <div className="relative overflow-hidden h-[75vh] md:w-full rounded-2xl">
         {slides.map((slide, index) => (
           <div
             key={index}
@@ -64,7 +64,7 @@ const Benefits = () => {
 
         <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-l from-black/70 to-transparent" />
 
-        <div className="relative z-10 flex flex-col justify-center md:items-end h-full gap-4 px-8 md:px-20">
+        <div className="relative z-10 flex flex-col justify-center md:items-end w-full h-full gap-4 px-8 md:px-20">
           <div>
             <h1 className="text-white text-center md:text-left text-[26px] sm:text-[46px] font-normal">
               {currentSlide.title}
